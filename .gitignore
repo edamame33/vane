@@ -1,0 +1,13 @@
+.build/
+dist/
+.DS_Store
+drafts/_critic-inputs/
+drafts/_motion-inputs/
+drafts/*/jobs/
+drafts/*/waited/
+drafts/*/shots/
+drafts/motion01/shots/
+
+# design exploration — not part of the product source
+drafts/
+.statement/
